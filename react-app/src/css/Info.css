@@ -5,16 +5,14 @@
   align-items: center;
   justify-content: center;
   background-color:#1A1B21;
-  width: fit-content;
-  color: aliceblue;
+  width: 340px; /* Match photo width exactly */
   padding-bottom:15px ;
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
-
-
 }
+
 .info-photo{
-  max-width: 300px;
+  width: 340px; /* Set exact width */
   max-height: 300px;
   margin: 0 0 20px 0; 
   border-radius: 10px;
