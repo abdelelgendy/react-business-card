@@ -27,24 +27,41 @@
 }
 .btns{
   font-size: 14px;
-  padding: 9px 20px; /* Adjusted padding for better proportion */
-  border-radius: 5px;
+  padding: 12px 24px; 
+  border-radius: 8px;
   border: none;
   display: flex;
   align-items: center;
   justify-content: center;
+  font-weight: 600; 
+  transition: all 0.2s ease;
+  cursor: pointer;
+  min-width: 100px;
+  letter-spacing: 0.5px; 
+  outline: none; 
 }
+
+.btns:hover {
+  opacity: 0.8;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+}
+
+.btns:focus {
+    outline: none; 
+}
+
 .btn-logo{
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 8px; /* Reduced gap for better alignment */
-  font-size: 14px; /* Match button font size */
+  gap: 8px; 
+  font-size: 14px; 
 }
 .btn-img{
-  width: 16px; /* Slightly smaller for better proportion */
-  height: 16px; /* Set height to maintain aspect ratio */
+  width: 16px; 
+  height: 16px; 
+
 }
 .about-info{
   display: flex;
@@ -62,4 +79,28 @@
   font-size: 15px;
   color: antiquewhite;
 
+}
+
+#email-btn {
+  background-color: #374151;
+  color: white;
+  border: 1px solid #4B5563;
+}
+
+#linkedin-btn{
+  background-color: #0A66C2;
+  color: white;
+}
+button > a{
+    text-decoration: none;
+    color: inherit; 
+}
+
+button > a:visited,
+button > a:hover,
+button > a:active,
+button > a:focus {
+    text-decoration: none;
+    color: inherit;
+    outline: none;
 }

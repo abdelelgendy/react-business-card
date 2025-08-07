@@ -10,13 +10,24 @@ const Info = ()=>{
 
         <div className="info-btns" >
             <button className="btns" >
-                <span className="btn-logo"><img className="btn-img" src="email.png" alt="" width="10px" />Email</span>
+                <a target="_blank"rel="noopener noreferrer" href="mailto:abdelelgendy9@gmail.com">
+                    <span className="btn-logo">
+                        <img className="btn-img" 
+                        src="email.png" alt="" 
+                        width="10px" />Email
+                </span>
+                </a>
             </button>
-            <button className="btns" >
-                <span className="btn-logo"><img className="btn-img" src="LinkedIn.png" alt="" width="10px"/>LinkedIn</span>
+            <button id="linkedin-btn" className="btns" >
+                <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/abdelrahman-elgendy-cs/">
+                    <span  className="btn-logo">
+                        <img className="btn-img" 
+                        src="LinkedIn.png" 
+                        />LinkedIn
+                    </span>
+                </a>
             </button>
         </div>
-
         </main>
 
     )
